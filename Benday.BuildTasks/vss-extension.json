@@ -2,7 +2,7 @@
   "manifestVersion": 1,
   "id": "build-task",
   "name": "Build & Release Tools",
-  "version": "4.1.0",
+  "version": "4.2.0",
   "publisher": "bendayconsulting",
   "public": true,
   "targets": [
