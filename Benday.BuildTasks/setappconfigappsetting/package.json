@@ -9,7 +9,7 @@
   "author": "bendayconsulting",
   "license": "ISC",
   "dependencies": {
-    "azure-pipelines-task-lib": "^4.12.1"
+    "azure-pipelines-task-lib": "^5.283.3"
   },
   "devDependencies": {
     "@types/node": "^22.7.5",
