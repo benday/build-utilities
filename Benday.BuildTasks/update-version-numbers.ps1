@@ -15,7 +15,7 @@ function Update-VersionForExtension {
     )
 
     $filename = "./vss-extension.json"
-    & slnutil setjsonvalue /filename:$filename /level1:version /value:"$majorVersionNumber.$minorVersion.0"
+    & slnutil setjsonvalue --filename $filename --level1 version --value "$majorVersionNumber.$minorVersion.0"
 }
 
 function Update-VersionForExtensionTask {
@@ -30,8 +30,8 @@ function Update-VersionForExtensionTask {
 
     Write-Host "updating $directoryName to $majorVersionNumber.$minorVersion"
 
-    & slnutil setjsonvalue /filename:$filename /level1:version /level2:Major /value:$majorVersionNumber
-    & slnutil setjsonvalue /filename:$filename /level1:version /level2:Minor /value:$minorVersion
+    & slnutil setjsonvalue --filename $filename --level1 version --level2 Major --value $majorVersionNumber
+    & slnutil setjsonvalue --filename $filename --level1 version --level2 Minor --value $minorVersion
 }
 
 Update-VersionForExtension -minorVersion $minorVersion

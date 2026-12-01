@@ -12,7 +12,7 @@
   "author": "Benjamin Day Consulting, Inc.",
   "version": {
     "Major": "4",
-    "Minor": "0",
+    "Minor": "1",
     "Patch": 0
   },
   "instanceNameFormat": "Run SQL using SqlCmd",
